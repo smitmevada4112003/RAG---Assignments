@@ -1,0 +1,16 @@
+ZOMATO & INSTAGRAM PRIVACY POLICY SUMMARY STATEMENT
+
+1. Information We Collect
+We collect information you provide directly to us when you create an account, update your profile, request customer support, or communicate with us. This information may include your name, email address, phone number, postal address, profile picture, payment method information, and any other information you choose to provide. When you use our services, such as ordering food delivery or posting photos, we automatically collect information about your interactions, location data, device identifiers, and log data.
+
+2. How We Use Your Information
+We use the information we collect to provide, maintain, and improve our services, process transactions, send transaction confirmations, and deliver customer support. We also use your data to personalize your experience, present tailored restaurant recommendations or targeted advertisements, monitor usage trends, enhance security, and prevent fraudulent transactions or illegal activities across our platform.
+
+3. Sharing and Disclosure of Information
+We may share your information with third-party service providers, delivery partners, drivers, and restaurant merchants to fulfill your food orders or facilitate platform features. We may also share information with analytics providers, advertising partners, and legal authorities if required by law or to protect the rights, property, and safety of our users, the public, or our company.
+
+4. Your Choices and Rights
+You have the right to access, update, or request deletion of your personal account information at any time through your app profile settings. You may also opt out of receiving promotional communications or location tracking by adjusting your mobile device permissions. However, disabling location permissions may affect the functionality of distance-based delivery features.
+
+5. Data Retention and Security
+We retain your personal data for as long as necessary to fulfill the purposes outlined in this policy or to comply with legal obligations. We implement robust physical, technical, and administrative security measures to protect your information against unauthorized access, loss, or disclosure.
